@@ -18,6 +18,15 @@ By analyzing job postings from a company’s careers page, the system retrieves 
 
 ---
 
+## ✨ See It in Action — Project Screenshots
+
+Experience the Cold Mail Generator visually! Explore these snapshots to get a real feel for the user interface, email creation process, and workflow.  
+Simply add your images to the `screenshots/` folder and then reference them below.
+
+<img width="1919" height="951" alt="Screenshot 2025-09-25 225323" src="https://github.com/user-attachments/assets/440f46dc-d1eb-48dd-9bcb-502dfdae0057" />
+
+---
+
 ## 📂 Project Structure
 
 ```
