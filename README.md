@@ -21,9 +21,18 @@ By analyzing job postings from a company’s careers page, the system retrieves 
 ## ✨ See It in Action — Project Screenshots
 
 Experience the Cold Mail Generator visually! Explore these snapshots to get a real feel for the user interface, email creation process, and workflow.  
-Simply add your images to the `screenshots/` folder and then reference them below.
 
+Extracting Job Listings
 <img width="1919" height="943" alt="image" src="https://github.com/user-attachments/assets/f200059c-527a-41dd-b43a-30608a1f10b6" />
+
+Company Information
+<img width="1570" height="944" alt="image" src="https://github.com/user-attachments/assets/32dab8e1-a643-43dc-92e6-297220f4343a" />
+
+Generate Cold Emails
+<img width="1919" height="946" alt="image" src="https://github.com/user-attachments/assets/55dfbbaa-b390-420f-9f9d-93f913548888" />
+
+Generated Cold Email
+<img width="1224" height="913" alt="image" src="https://github.com/user-attachments/assets/750088ac-75cc-4806-bcb2-253e017e9a92" />
 
 ---
 
